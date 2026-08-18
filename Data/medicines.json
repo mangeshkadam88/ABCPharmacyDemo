@@ -1,0 +1,47 @@
+[
+  {
+    "id": "5f8a1b1e-1111-4a2a-8b1a-000000000001",
+    "fullName": "Paracetamol 500mg",
+    "notes": "Pain reliever and fever reducer",
+    "expiryDate": "2026-09-01T00:00:00Z",
+    "quantity": 8,
+    "price": 25.50,
+    "brand": "Cipla"
+  },
+  {
+    "id": "5f8a1b1e-1111-4a2a-8b1a-000000000002",
+    "fullName": "Amoxicillin 250mg",
+    "notes": "Antibiotic capsule",
+    "expiryDate": "2027-05-15T00:00:00Z",
+    "quantity": 50,
+    "price": 85.00,
+    "brand": "Sun Pharma"
+  },
+  {
+    "id": "5f8a1b1e-1111-4a2a-8b1a-000000000003",
+    "fullName": "Cetirizine 10mg",
+    "notes": "Antihistamine for allergies",
+    "expiryDate": "2026-08-30T00:00:00Z",
+    "quantity": 100,
+    "price": 12.75,
+    "brand": "Dr. Reddy\u0027s"
+  },
+  {
+    "id": "5f8a1b1e-1111-4a2a-8b1a-000000000004",
+    "fullName": "Ibuprofen 400mg",
+    "notes": "Anti-inflammatory tablet",
+    "expiryDate": "2028-01-20T00:00:00Z",
+    "quantity": 5,
+    "price": 30.00,
+    "brand": "Cipla"
+  },
+  {
+    "id": "5f8a1b1e-1111-4a2a-8b1a-000000000005",
+    "fullName": "Vitamin C 500mg",
+    "notes": "Immunity booster",
+    "expiryDate": "2026-12-31T00:00:00Z",
+    "quantity": 200,
+    "price": 45.00,
+    "brand": "HealthVit"
+  }
+]

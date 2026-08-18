@@ -1,0 +1,11 @@
+
+tr.table-danger.table-warning {
+  --bs-table-bg: var(--bs-table-bg-type, #f8d7da);
+}
+
+#liveToast.text-bg-success { background-color: var(--bs-success) !important; }
+#liveToast.text-bg-danger { background-color: var(--bs-danger) !important; }
+
+.navbar-brand {
+  letter-spacing: 0.2px;
+}
